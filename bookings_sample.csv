@@ -1,0 +1,101 @@
+booking_id,booking_date,customer_name,email,phone,tour_package,destination,num_people,price_per_person,total_price,status,pickup_lat,pickup_lon,notes
+B1000,2024-04-12,Customer_1,customer1@example.com,+254741632483,6 Days Kenya Highlights Safari,Naivasha,3,250,750,paid,-1.6667,36.7503,Referred by partner
+B1001,2024-11-04,Customer_2,customer2@example.com,+254752860080,4 Days Masai Mara + Lake Nakuru Safari,Tsavo West,2,200,400,booked,-1.2032,36.0347,Referred by partner
+B1002,2024-02-28,Customer_3,customer3@example.com,+254762286002,7 Days Kenya Classic Adventure,Lake Nakuru,4,200,800,booked,-0.7137,36.7097,Online booking
+B1003,2025-07-20,Customer_4,customer4@example.com,+254726845364,6 Days Kenya Highlights Safari,Masai Mara,3,250,750,paid,-1.5401,37.179,New lead from WhatsApp
+B1004,2024-12-05,Customer_5,customer5@example.com,+254778979792,6 Days Kenya Highlights Safari,Samburu,4,350,1400,paid,-1.4473,36.9502,Online booking
+B1005,2025-07-15,Customer_6,customer6@example.com,+254744119117,6 Days Kenya Highlights Safari,Lake Nakuru,2,200,400,booked,-1.0046,36.8685,Online booking
+B1006,2024-10-22,Customer_7,customer7@example.com,+254759160571,2 Days Amboseli National Park Safari,Naivasha,2,350,700,paid,-1.8387,36.4478,Requested custom package
+B1007,2024-02-10,Customer_8,customer8@example.com,+254762562567,2 Days Amboseli National Park Safari,Samburu,5,120,600,booked,-2.0503,36.2533,Referred by partner
+B1008,2025-05-13,Customer_9,customer9@example.com,+254747407771,3 Days Masai Mara Camping Safari,Amboseli,3,120,360,paid,-1.2154,37.0388,Returning client
+B1009,2024-02-02,Customer_10,customer10@example.com,+254744045666,7 Days Kenya Classic Adventure,Samburu,5,180,900,paid,-1.1168,36.1263,Requested custom package
+B1010,2025-04-06,Customer_11,customer11@example.com,+254717887739,5 Days Amboseli + Tsavo West Safari,Masai Mara,5,150,750,booked,-1.546,36.9332,Requested custom package
+B1011,2025-07-28,Customer_12,customer12@example.com,+254727750764,7 Days Kenya Classic Adventure,Masai Mara,4,250,1000,paid,-1.3879,36.9428,Referred by partner
+B1012,2025-06-24,Customer_13,customer13@example.com,+254754066131,6 Days Kenya Highlights Safari,Naivasha,3,180,540,booked,-0.9338,36.9315,
+B1013,2024-11-26,Customer_14,customer14@example.com,+254799583549,4 Days Masai Mara + Lake Nakuru Safari,Samburu,4,120,480,booked,-1.4027,36.6529,Returning client
+B1014,2025-09-19,Customer_15,customer15@example.com,+254731200096,2 Days Amboseli National Park Safari,Masai Mara,3,350,1050,booked,-1.824,37.9775,Referred by partner
+B1015,2024-08-21,Customer_16,customer16@example.com,+254720274621,6 Days Kenya Highlights Safari,Samburu,3,300,900,booked,-2.1366,37.3055,Returning client
+B1016,2025-03-17,Customer_17,customer17@example.com,+254796881845,6 Days Kenya Highlights Safari,Tsavo West,2,180,360,booked,-1.2759,37.7853,Requested custom package
+B1017,2024-08-12,Customer_18,customer18@example.com,+254791121402,3 Days Masai Mara Camping Safari,Amboseli,2,250,500,booked,-0.8429,37.1008,Returning client
+B1018,2024-10-20,Customer_19,customer19@example.com,+254745562619,2 Days Amboseli National Park Safari,Tsavo West,2,300,600,booked,-1.095,37.0174,Referred by partner
+B1019,2024-11-21,Customer_20,customer20@example.com,+254743267858,2 Days Amboseli National Park Safari,Amboseli,4,200,800,paid,-1.2963,36.6538,Online booking
+B1020,2025-05-03,Customer_21,customer21@example.com,+254753799966,3 Days Masai Mara Camping Safari,Samburu,2,120,240,paid,-1.635,37.0709,
+B1021,2024-10-24,Customer_22,customer22@example.com,+254742797855,5 Days Amboseli + Tsavo West Safari,Samburu,4,150,600,cancelled,-1.9842,36.8476,Referred by partner
+B1022,2024-01-09,Customer_23,customer23@example.com,+254740831219,3 Days Masai Mara Camping Safari,Amboseli,3,180,540,paid,-0.9317,36.7093,Referred by partner
+B1023,2025-09-16,Customer_24,customer24@example.com,+254731739356,6 Days Kenya Highlights Safari,Diani Beach,4,300,1200,booked,-1.1828,36.5143,New lead from WhatsApp
+B1024,2024-12-03,Customer_25,customer25@example.com,+254765403796,4 Days Masai Mara + Lake Nakuru Safari,Diani Beach,3,250,750,booked,-1.6899,37.1148,Online booking
+B1025,2025-05-18,Customer_26,customer26@example.com,+254711983509,7 Days Kenya Classic Adventure,Amboseli,1,120,120,paid,-0.3907,36.8588,
+B1026,2024-02-07,Customer_27,customer27@example.com,+254796343264,3 Days Diani Beach Getaway,Naivasha,3,300,900,paid,-2.0746,36.4611,Online booking
+B1027,2025-04-25,Customer_28,customer28@example.com,+254746998516,2 Days Amboseli National Park Safari,Tsavo West,5,180,900,paid,-1.3046,36.8762,
+B1028,2024-04-08,Customer_29,customer29@example.com,+254753369428,6 Days Kenya Highlights Safari,Masai Mara,5,250,1250,booked,-1.481,37.1108,Returning client
+B1029,2024-09-12,Customer_30,customer30@example.com,+254724716695,5 Days Amboseli + Tsavo West Safari,Lake Nakuru,1,150,150,paid,-1.048,37.5052,New lead from WhatsApp
+B1030,2024-10-14,Customer_31,customer31@example.com,+254750869792,7 Days Kenya Classic Adventure,Diani Beach,2,350,700,paid,-1.1569,37.0243,Returning client
+B1031,2024-09-02,Customer_32,customer32@example.com,+254792008891,7 Days Kenya Classic Adventure,Naivasha,2,350,700,booked,-1.0373,36.2256,New lead from WhatsApp
+B1032,2024-02-05,Customer_33,customer33@example.com,+254712503771,2 Days Amboseli National Park Safari,Tsavo West,1,300,300,paid,-1.4261,37.1036,New lead from WhatsApp
+B1033,2024-02-20,Customer_34,customer34@example.com,+254718849851,3 Days Masai Mara Camping Safari,Lake Nakuru,5,300,1500,paid,-1.4888,37.2356,Requested custom package
+B1034,2024-09-20,Customer_35,customer35@example.com,+254763386038,2 Days Amboseli National Park Safari,Tsavo West,4,200,800,paid,-0.3444,37.5374,Online booking
+B1035,2024-09-25,Customer_36,customer36@example.com,+254778532150,4 Days Masai Mara + Lake Nakuru Safari,Tsavo West,2,300,600,booked,-1.8232,36.0038,New lead from WhatsApp
+B1036,2025-04-18,Customer_37,customer37@example.com,+254711043233,2 Days Amboseli National Park Safari,Diani Beach,1,200,200,booked,-1.4337,36.6729,
+B1037,2024-04-27,Customer_38,customer38@example.com,+254787183765,3 Days Masai Mara Camping Safari,Naivasha,5,120,600,cancelled,-1.1491,37.4605,Requested custom package
+B1038,2024-09-03,Customer_39,customer39@example.com,+254733295179,5 Days Amboseli + Tsavo West Safari,Tsavo West,2,180,360,paid,-1.1225,37.1099,New lead from WhatsApp
+B1039,2025-04-18,Customer_40,customer40@example.com,+254760018037,2 Days Amboseli National Park Safari,Samburu,4,120,480,booked,-1.468,36.8557,Requested custom package
+B1040,2024-04-09,Customer_41,customer41@example.com,+254738709379,4 Days Masai Mara + Lake Nakuru Safari,Tsavo West,2,150,300,paid,-0.0252,36.8337,New lead from WhatsApp
+B1041,2025-05-11,Customer_42,customer42@example.com,+254771704882,6 Days Kenya Highlights Safari,Amboseli,4,200,800,booked,-1.5461,37.6445,Referred by partner
+B1042,2025-09-04,Customer_43,customer43@example.com,+254740185054,6 Days Kenya Highlights Safari,Amboseli,1,120,120,paid,-1.5676,36.4528,
+B1043,2024-09-09,Customer_44,customer44@example.com,+254718454561,5 Days Amboseli + Tsavo West Safari,Lake Nakuru,3,350,1050,booked,-0.946,36.6142,Referred by partner
+B1044,2025-09-08,Customer_45,customer45@example.com,+254781819939,7 Days Kenya Classic Adventure,Tsavo West,2,250,500,booked,-1.1205,36.7685,New lead from WhatsApp
+B1045,2025-04-01,Customer_46,customer46@example.com,+254772976036,5 Days Amboseli + Tsavo West Safari,Masai Mara,3,200,600,booked,-1.5677,37.2648,Online booking
+B1046,2025-01-03,Customer_47,customer47@example.com,+254769946863,7 Days Kenya Classic Adventure,Naivasha,1,180,180,booked,-1.2951,37.1724,Returning client
+B1047,2024-12-07,Customer_48,customer48@example.com,+254798132318,2 Days Amboseli National Park Safari,Amboseli,3,120,360,booked,-1.1432,36.7502,Online booking
+B1048,2025-05-20,Customer_49,customer49@example.com,+254747342772,7 Days Kenya Classic Adventure,Naivasha,5,180,900,paid,-1.8763,36.9077,Returning client
+B1049,2024-02-08,Customer_50,customer50@example.com,+254764564054,2 Days Amboseli National Park Safari,Naivasha,2,150,300,booked,-2.136,37.5082,Requested custom package
+B1050,2024-08-22,Customer_51,customer51@example.com,+254795218477,5 Days Amboseli + Tsavo West Safari,Lake Nakuru,4,120,480,paid,-1.6289,36.8975,Requested custom package
+B1051,2024-06-16,Customer_52,customer52@example.com,+254751869822,4 Days Masai Mara + Lake Nakuru Safari,Masai Mara,2,180,360,paid,-0.8383,36.609,Returning client
+B1052,2024-10-27,Customer_53,customer53@example.com,+254710448345,6 Days Kenya Highlights Safari,Tsavo West,4,350,1400,booked,-0.7087,36.4482,Referred by partner
+B1053,2024-02-08,Customer_54,customer54@example.com,+254783851335,3 Days Diani Beach Getaway,Amboseli,5,250,1250,booked,-0.6639,36.9887,Requested custom package
+B1054,2024-12-26,Customer_55,customer55@example.com,+254797580056,7 Days Kenya Classic Adventure,Masai Mara,3,250,750,booked,-1.5197,35.8163,Returning client
+B1055,2024-04-26,Customer_56,customer56@example.com,+254758518372,3 Days Diani Beach Getaway,Lake Nakuru,4,250,1000,cancelled,-1.2104,36.805,Online booking
+B1056,2024-08-14,Customer_57,customer57@example.com,+254720986868,5 Days Amboseli + Tsavo West Safari,Tsavo West,1,150,150,booked,-1.5807,36.4132,
+B1057,2024-09-15,Customer_58,customer58@example.com,+254765860631,7 Days Kenya Classic Adventure,Masai Mara,3,200,600,cancelled,-1.3573,36.5598,Online booking
+B1058,2025-01-07,Customer_59,customer59@example.com,+254781275364,4 Days Masai Mara + Lake Nakuru Safari,Tsavo West,4,150,600,booked,-1.6028,36.45,Returning client
+B1059,2025-05-16,Customer_60,customer60@example.com,+254745154828,7 Days Kenya Classic Adventure,Masai Mara,1,120,120,booked,-1.9058,37.0719,
+B1060,2025-06-30,Customer_61,customer61@example.com,+254717136029,2 Days Amboseli National Park Safari,Diani Beach,2,180,360,paid,-1.8281,37.5326,New lead from WhatsApp
+B1061,2024-09-07,Customer_62,customer62@example.com,+254715001045,2 Days Amboseli National Park Safari,Naivasha,1,300,300,paid,-1.9853,37.3415,Referred by partner
+B1062,2025-04-05,Customer_63,customer63@example.com,+254739702914,3 Days Masai Mara Camping Safari,Lake Nakuru,1,180,180,booked,-1.163,37.5646,Requested custom package
+B1063,2024-01-23,Customer_64,customer64@example.com,+254727864557,2 Days Amboseli National Park Safari,Naivasha,5,150,750,paid,-1.4252,36.1604,Returning client
+B1064,2024-02-20,Customer_65,customer65@example.com,+254791052418,2 Days Amboseli National Park Safari,Naivasha,4,300,1200,paid,-2.6913,36.6927,Referred by partner
+B1065,2024-11-01,Customer_66,customer66@example.com,+254758515838,6 Days Kenya Highlights Safari,Masai Mara,4,250,1000,booked,-1.1345,37.3368,Requested custom package
+B1066,2025-07-31,Customer_67,customer67@example.com,+254742843745,5 Days Amboseli + Tsavo West Safari,Amboseli,4,150,600,booked,-1.9923,37.3777,Online booking
+B1067,2024-09-05,Customer_68,customer68@example.com,+254772754884,3 Days Diani Beach Getaway,Masai Mara,4,300,1200,paid,-1.9814,36.7778,New lead from WhatsApp
+B1068,2024-02-22,Customer_69,customer69@example.com,+254748660995,4 Days Masai Mara + Lake Nakuru Safari,Naivasha,3,180,540,booked,-1.1534,36.424,Returning client
+B1069,2024-07-13,Customer_70,customer70@example.com,+254715723601,5 Days Amboseli + Tsavo West Safari,Amboseli,5,150,750,paid,-1.0536,36.5885,Online booking
+B1070,2025-06-17,Customer_71,customer71@example.com,+254724677069,2 Days Amboseli National Park Safari,Diani Beach,1,250,250,booked,-1.5215,36.3208,New lead from WhatsApp
+B1071,2024-03-13,Customer_72,customer72@example.com,+254725152994,4 Days Masai Mara + Lake Nakuru Safari,Masai Mara,1,300,300,booked,-1.3449,36.7116,Requested custom package
+B1072,2024-10-29,Customer_73,customer73@example.com,+254733335437,7 Days Kenya Classic Adventure,Diani Beach,2,200,400,booked,-0.642,36.7004,Referred by partner
+B1073,2024-11-07,Customer_74,customer74@example.com,+254757756479,5 Days Amboseli + Tsavo West Safari,Samburu,3,350,1050,paid,-1.4433,37.1607,Returning client
+B1074,2025-09-22,Customer_75,customer75@example.com,+254772132760,2 Days Amboseli National Park Safari,Tsavo West,2,350,700,booked,-1.5586,36.3674,Returning client
+B1075,2025-06-08,Customer_76,customer76@example.com,+254735153646,6 Days Kenya Highlights Safari,Masai Mara,4,150,600,paid,-1.6496,36.7987,
+B1076,2024-02-03,Customer_77,customer77@example.com,+254769292991,7 Days Kenya Classic Adventure,Masai Mara,4,180,720,booked,-1.0154,36.6842,New lead from WhatsApp
+B1077,2025-03-18,Customer_78,customer78@example.com,+254726514877,5 Days Amboseli + Tsavo West Safari,Naivasha,5,120,600,booked,-1.5603,36.6051,
+B1078,2025-08-29,Customer_79,customer79@example.com,+254757870026,7 Days Kenya Classic Adventure,Masai Mara,3,180,540,booked,-1.2304,37.1631,Online booking
+B1079,2025-10-07,Customer_80,customer80@example.com,+254793721515,3 Days Diani Beach Getaway,Masai Mara,3,300,900,paid,-0.4827,37.4478,Requested custom package
+B1080,2024-11-21,Customer_81,customer81@example.com,+254794740096,4 Days Masai Mara + Lake Nakuru Safari,Diani Beach,4,180,720,booked,-1.2137,37.4836,New lead from WhatsApp
+B1081,2024-11-15,Customer_82,customer82@example.com,+254782017911,3 Days Diani Beach Getaway,Naivasha,3,350,1050,booked,-1.5607,36.819,New lead from WhatsApp
+B1082,2024-09-17,Customer_83,customer83@example.com,+254721643208,7 Days Kenya Classic Adventure,Lake Nakuru,4,150,600,booked,-1.5408,37.1041,Returning client
+B1083,2025-07-03,Customer_84,customer84@example.com,+254728161634,7 Days Kenya Classic Adventure,Amboseli,1,250,250,paid,-1.2321,36.8358,Referred by partner
+B1084,2025-05-27,Customer_85,customer85@example.com,+254744427604,3 Days Diani Beach Getaway,Tsavo West,5,180,900,paid,-1.495,36.627,Requested custom package
+B1085,2024-01-05,Customer_86,customer86@example.com,+254727606951,5 Days Amboseli + Tsavo West Safari,Amboseli,2,300,600,booked,-1.4081,37.179,
+B1086,2025-09-28,Customer_87,customer87@example.com,+254727691444,3 Days Diani Beach Getaway,Masai Mara,1,120,120,booked,-1.0253,35.8642,Referred by partner
+B1087,2024-02-08,Customer_88,customer88@example.com,+254725586926,5 Days Amboseli + Tsavo West Safari,Diani Beach,3,350,1050,paid,-1.6528,37.005,Requested custom package
+B1088,2024-10-15,Customer_89,customer89@example.com,+254787859104,6 Days Kenya Highlights Safari,Diani Beach,3,200,600,cancelled,-0.9687,37.204,
+B1089,2024-07-14,Customer_90,customer90@example.com,+254782506526,3 Days Diani Beach Getaway,Lake Nakuru,2,250,500,paid,-0.885,36.596,Online booking
+B1090,2024-08-03,Customer_91,customer91@example.com,+254762411802,6 Days Kenya Highlights Safari,Samburu,5,250,1250,booked,-0.7343,36.6106,Referred by partner
+B1091,2024-10-18,Customer_92,customer92@example.com,+254746940933,4 Days Masai Mara + Lake Nakuru Safari,Amboseli,3,250,750,paid,-1.3448,36.9306,New lead from WhatsApp
+B1092,2024-10-28,Customer_93,customer93@example.com,+254741549031,5 Days Amboseli + Tsavo West Safari,Tsavo West,2,250,500,booked,-1.4075,36.6241,Online booking
+B1093,2025-04-04,Customer_94,customer94@example.com,+254769220571,6 Days Kenya Highlights Safari,Tsavo West,4,250,1000,paid,-1.6162,36.9886,New lead from WhatsApp
+B1094,2024-02-20,Customer_95,customer95@example.com,+254749816537,2 Days Amboseli National Park Safari,Diani Beach,1,300,300,paid,-1.4317,36.6119,
+B1095,2025-02-23,Customer_96,customer96@example.com,+254728492846,3 Days Diani Beach Getaway,Samburu,1,120,120,paid,-0.2845,37.0096,Returning client
+B1096,2024-11-04,Customer_97,customer97@example.com,+254736395160,3 Days Masai Mara Camping Safari,Lake Nakuru,4,120,480,booked,-1.7048,36.1381,New lead from WhatsApp
+B1097,2024-03-15,Customer_98,customer98@example.com,+254774164715,3 Days Diani Beach Getaway,Lake Nakuru,2,180,360,paid,-1.9011,36.6957,Referred by partner
+B1098,2024-06-27,Customer_99,customer99@example.com,+254741199893,3 Days Diani Beach Getaway,Masai Mara,4,300,1200,booked,-0.8845,36.5207,New lead from WhatsApp
+B1099,2024-06-04,Customer_100,customer100@example.com,+254782507733,4 Days Masai Mara + Lake Nakuru Safari,Naivasha,1,350,350,cancelled,-0.3893,36.1483,Online booking

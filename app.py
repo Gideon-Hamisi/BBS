@@ -1,10 +1,35 @@
-# app.py
+import os
+import sys
+import subprocess
+
+# List of required packages
+required_packages = [
+    "streamlit",
+    "pandas",
+    "numpy",
+    "plotly",
+    "xlsxwriter",
+    "gspread",
+    "oauth2client"
+]
+
+# Install any that are missing
+for package in required_packages:
+    try:
+        __import__(package)
+    except ImportError:
+        print(f"Installing missing package: {package}")
+        subprocess.check_call([sys.executable, "-m", "pip", "install", package])
+ # app.py
 import streamlit as st
 import pandas as pd
 import numpy as np
 import datetime as dt
 import plotly.express as px
 from io import BytesIO
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning, message=".*PyArrow.*")
+
 
 # Optional Google Sheets support
 try:
@@ -178,9 +203,9 @@ def to_excel_bytes(df_):
     output = BytesIO()
     with pd.ExcelWriter(output, engine='xlsxwriter') as writer:
         df_.to_excel(writer, index=False, sheet_name='bookings')
-        writer.save()
     processed_data = output.getvalue()
     return processed_data
+
 
 st.download_button("Download filtered bookings (Excel)", data=to_excel_bytes(df_f), file_name="bookings_filtered.xlsx")
 
